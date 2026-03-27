@@ -13,3 +13,5 @@
 `npm run preprod` Build the application and serve locally on port 1234
 
 `npm run deploy` Build application and deploy to github pages
+
+test
