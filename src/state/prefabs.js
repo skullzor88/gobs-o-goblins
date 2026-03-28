@@ -38,7 +38,7 @@ export const HealthPotion = {
   components: [
     {
       type: "Appearance",
-      properties: { char: "!", color: "#DAA520" },
+      properties: { char: "🏺", color: "#DAA520" },
     },
     {
       type: "Description",
@@ -61,11 +61,11 @@ export const ScrollLightning = {
   components: [
     {
       type: "Appearance",
-      properties: { char: "♪", color: "#DAA520" },
+      properties: { char: "📜", color: "#DAA520" },
     },
     {
       type: "Description",
-      properties: { name: "scroll of lightning" },
+      properties: { name: "scroll of lightning", color: "#DAA520" },
     },
     {
       type: "Effects",
@@ -89,11 +89,11 @@ export const ScrollParalyze = {
   components: [
     {
       type: "Appearance",
-      properties: { char: "♪", color: "#DAA520" },
+      properties: { char: "📜", color: "#DAA520" },
     },
     {
       type: "Description",
-      properties: { name: "scroll of paralyze" },
+      properties: { name: "scroll of paralyze", color: "#DAA520" },
     },
     {
       type: "Effects",
@@ -118,11 +118,11 @@ export const ScrollFireball = {
   components: [
     {
       type: "Appearance",
-      properties: { char: "♪", color: "#DAA520" },
+      properties: { char: "📜", color: "#DAA520" },
     },
     {
       type: "Description",
-      properties: { name: "scroll of fireball" },
+      properties: { name: "scroll of fireball", color: "#ff3c00" },
     },
     {
       type: "Effects",
@@ -154,7 +154,7 @@ export const Wall = {
     { type: "IsOpaque" },
     {
       type: "Appearance",
-      properties: { char: "#", color: "#AAA" },
+      properties: { char: "⬛", color: "#7e7e7e" },
     },
     {
       type: "Description",
@@ -184,7 +184,7 @@ export const StairsUp = {
   components: [
     {
       type: "Appearance",
-      properties: { char: "<", color: "#AAA" },
+      properties: { char: "⏫", color: "#AAA" },
     },
     {
       type: "Description",
@@ -199,7 +199,7 @@ export const StairsDown = {
   components: [
     {
       type: "Appearance",
-      properties: { char: ">", color: "#AAA" },
+      properties: { char: "⏬", color: "#AAA" },
     },
     {
       type: "Description",
@@ -214,7 +214,7 @@ export const Player = {
   components: [
     {
       type: "Appearance",
-      properties: { char: "@", color: "#FFF" },
+      properties: { char: "😀", color: "#FFF" },
     },
     {
       type: "Description",
@@ -231,7 +231,7 @@ export const Goblin = {
     { type: "Ai" },
     {
       type: "Appearance",
-      properties: { char: "g", color: "green" },
+      properties: { char: "🧌", color: "green" },
     },
     {
       type: "Description",

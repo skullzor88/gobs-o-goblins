@@ -34,7 +34,7 @@ const devServer = () => {
   if (process.env.NODE_ENV === "development") {
     return {
       devServer: {
-        contentBase: "./dist",
+        static: "./dist",
         open: false,
       },
     };
